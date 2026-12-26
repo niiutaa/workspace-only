@@ -1,0 +1,9 @@
+{
+  "name": "workspace-only",
+  "version": "0.1.0",
+  "description": "Limits Claude Code to the files you have given it. Adds a skill and a hook; run `workspace-only install claude-code` for the sandbox settings a plugin cannot set.",
+  "author": {
+    "name": "Nikita"
+  },
+  "license": "UNLICENSED"
+}

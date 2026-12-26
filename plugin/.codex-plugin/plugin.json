@@ -1,0 +1,16 @@
+{
+  "name": "workspace-only",
+  "version": "0.1.0",
+  "description": "Tells Codex which files it may use. The skill alone enforces nothing; use `workspace-only run codex` or `workspace-only install codex` for that.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Workspace Only",
+    "shortDescription": "Keep Codex to the files you gave it",
+    "developerName": "Nikita",
+    "category": "Developer Tools"
+  },
+  "author": {
+    "name": "Nikita"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "workspace-only",
+  "description": "Keeps AI assistants to the files you have given them.",
+  "owner": {
+    "name": "Nikita"
+  },
+  "plugins": [
+    {
+      "name": "workspace-only",
+      "source": "./plugin",
+      "description": "Limits Claude Code to the files you have given it."
+    }
+  ]
+}
